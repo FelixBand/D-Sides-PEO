@@ -1,0 +1,206 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				61,
+				-4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left0"
+		},
+		{
+			"offsets": [
+				39,
+				-66
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down0"
+		},
+		{
+			"offsets": [
+				51,
+				-1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right0"
+		},
+		{
+			"offsets": [
+				-11,
+				40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up0"
+		},
+		{
+			"offsets": [
+				64,
+				-12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "LeftMISS"
+		},
+		{
+			"offsets": [
+				40,
+				-65
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "DownMISS"
+		},
+		{
+			"offsets": [
+				-2,
+				51
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "UpMISS"
+		},
+		{
+			"offsets": [
+				57,
+				3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "RightMISS"
+		},
+		{
+			"offsets": [
+				97,
+				7
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "BFDodgeLeft"
+		},
+		{
+			"offsets": [
+				-40,
+				-146
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "BFDodgeRight"
+		},
+		{
+			"offsets": [
+				65,
+				173
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeUP",
+			"flipX": false,
+			"indices": [],
+			"name": "BFDodgeUp"
+		},
+		{
+			"offsets": [
+				76,
+				-130
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "BFDodgeDown"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				38,
+				9
+			],
+			"anim": "scene",
+			"fps": 24,
+			"name": "BFTrickyEntrance",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				83,
+				6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "end",
+			"flipX": false,
+			"indices": [],
+			"name": "BFend"
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/bf-grunt",
+	"position": [
+		20,
+		320
+	],
+	"healthicon": "bfgrunt",
+	"flip_x": true,
+	"healthbar_colors": [
+		228,
+		85,
+		216
+	],
+	"camera_position": [
+		322,
+		24
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

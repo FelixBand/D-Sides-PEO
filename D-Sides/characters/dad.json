@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"cameraOffset": [
+				0,
+				0
+			],
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "DadIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"cameraOffset": [
+				-30,
+				0
+			],
+			"offsets": [
+				133,
+				-18
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "DadLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"cameraOffset": [
+				0,
+				30
+			],
+			"offsets": [
+				34,
+				-63
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DadDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"cameraOffset": [
+				0,
+				-30
+			],
+			"offsets": [
+				85,
+				66
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "DadUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"cameraOffset": [
+				30,
+				0
+			],
+			"offsets": [
+				10,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "DadRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				79,
+				61
+			],
+			"anim": "ending",
+			"fps": 24,
+			"name": "DadTomato",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				79,
+				61
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "ending-loop",
+			"flipX": false,
+			"indices": [
+				54,
+				55
+			],
+			"name": "DadTomato"
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/dad-d",
+	"position": [
+		70,
+		-30
+	],
+	"healthicon": "dad-d",
+	"flip_x": false,
+	"healthbar_colors": [
+		168,
+		1,
+		52
+	],
+	"camera_position": [
+		-10,
+		-20
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

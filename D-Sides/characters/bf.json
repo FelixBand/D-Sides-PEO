@@ -1,0 +1,310 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				35,
+				-5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "BFLeft"
+		},
+		{
+			"offsets": [
+				0,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "BFDown"
+		},
+		{
+			"offsets": [
+				-46,
+				45
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "BfUp"
+		},
+		{
+			"offsets": [
+				-16,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "BFRight"
+		},
+		{
+			"offsets": [
+				-39,
+				52
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "BFMissUp"
+		},
+		{
+			"offsets": [
+				-28,
+				5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "BFMissRight"
+		},
+		{
+			"offsets": [
+				43,
+				-12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "BfHey!"
+		},
+		{
+			"offsets": [
+				-9,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "scared",
+			"indices": [],
+			"name": "BFScared"
+		},
+		{
+			"offsets": [
+				-4,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "BFIdle"
+		},
+		{
+			"offsets": [
+				99,
+				-26
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeLEFT",
+			"indices": [],
+			"name": "BFDodgeLeft"
+		},
+		{
+			"offsets": [
+				10,
+				-6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeDOWN",
+			"indices": [],
+			"name": "BFDodgeDown"
+		},
+		{
+			"offsets": [
+				-29,
+				52
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeUP",
+			"indices": [],
+			"name": "BFDodgeUp"
+		},
+		{
+			"offsets": [
+				56,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "sing_dodgeRIGHT",
+			"indices": [],
+			"name": "BFDodgeRight"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-1,
+				-54
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "BFMissDown",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				38,
+				0
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "BFMissLeft",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				20,
+				11
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "smug",
+			"flipX": false,
+			"indices": [],
+			"name": "BFSmug"
+		},
+		{
+			"offsets": [
+				51,
+				-24
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Left_Alt"
+		},
+		{
+			"offsets": [
+				-44,
+				-1
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Right_Alt"
+		},
+		{
+			"offsets": [
+				-67,
+				82
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Up_Alt"
+		},
+		{
+			"offsets": [
+				-21,
+				-47
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Down_Alt"
+		},
+		{
+			"offsets": [
+				14,
+				-5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "spaghetti",
+			"flipX": false,
+			"indices": [],
+			"name": "GetUp"
+		},
+		{
+			"offsets": [
+				60,
+				23
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "laugh-loop",
+			"flipX": false,
+			"indices": [
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35
+			],
+			"name": "BFLaugh"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				60,
+				23
+			],
+			"anim": "laugh",
+			"fps": 24,
+			"name": "BFLaugh",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/boyfriend-d",
+	"position": [
+		40,
+		340
+	],
+	"healthicon": "bf-d",
+	"flip_x": true,
+	"healthbar_colors": [
+		228,
+		85,
+		216
+	],
+	"camera_position": [
+		140,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

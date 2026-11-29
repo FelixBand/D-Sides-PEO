@@ -1,0 +1,74 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				507,
+				147
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "pop",
+			"flipX": false,
+			"indices": [],
+			"name": "DDCutout"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				507,
+				147
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "DDCutout",
+			"indices": [
+				0,
+				0
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				507,
+				147
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "DDCutout",
+			"indices": [
+				12,
+				13
+			],
+			"flipX": false
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/Cutout",
+	"position": [
+		530,
+		60
+	],
+	"healthicon": "shuckydad",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-468,
+		-170
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

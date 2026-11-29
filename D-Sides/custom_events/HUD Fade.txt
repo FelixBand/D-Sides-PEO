@@ -1,0 +1,2 @@
+value1: Bop intensity (1 is normal)
+value2: 

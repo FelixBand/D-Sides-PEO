@@ -1,0 +1,211 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				112,
+				-93
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "Down0"
+		},
+		{
+			"offsets": [
+				45,
+				28
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "Left0"
+		},
+		{
+			"offsets": [
+				-82,
+				34
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "Right0"
+		},
+		{
+			"offsets": [
+				-92,
+				195
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "Up0"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-65,
+				-98
+			],
+			"anim": "sing_shootDOWN",
+			"fps": 24,
+			"name": "DownSHOOT",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-50,
+				43
+			],
+			"anim": "sing_shootLEFT",
+			"fps": 24,
+			"name": "LeftSHOOT",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-102,
+				-24
+			],
+			"anim": "sing_shootRIGHT",
+			"fps": 24,
+			"name": "RightSHOOT",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-178,
+				132
+			],
+			"anim": "sing_shootUP",
+			"fps": 24,
+			"name": "UpSHOOT",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-72,
+				43
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "AltIdle"
+		},
+		{
+			"offsets": [
+				132,
+				52
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "scene",
+			"flipX": false,
+			"indices": [],
+			"name": "Surprise"
+		},
+		{
+			"offsets": [
+				-73,
+				353
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot",
+			"flipX": false,
+			"indices": [],
+			"name": "ShootingTricky"
+		},
+		{
+			"offsets": [
+				41,
+				13
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "FinalNote"
+		},
+		{
+			"offsets": [
+				15,
+				23
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "End",
+			"flipX": false,
+			"indices": [],
+			"name": "End"
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/hank-d",
+	"position": [
+		-120,
+		310
+	],
+	"healthicon": "hank",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		1,
+		1
+	],
+	"camera_position": [
+		120,
+		20
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

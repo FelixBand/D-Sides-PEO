@@ -1,0 +1,210 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				136,
+				125
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-tricky",
+			"flipX": false,
+			"indices": [],
+			"name": "TrickyIdle"
+		},
+		{
+			"offsets": [
+				147,
+				71
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "TrickyLeft"
+		},
+		{
+			"offsets": [
+				16,
+				44
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "TrickyRight"
+		},
+		{
+			"offsets": [
+				-9,
+				104
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "TrickyUp"
+		},
+		{
+			"offsets": [
+				72,
+				-43
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "TrickyDown"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"name": "GruntGFidle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"name": "GruntGFidle",
+			"indices": [
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				155,
+				1295
+			],
+			"anim": "scene",
+			"fps": 24,
+			"name": "TrickyEntrance",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-440,
+				764
+			],
+			"anim": "dieGF",
+			"fps": 24,
+			"name": "gfDIES",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				102,
+				122
+			],
+			"anim": "dieTRICK-1",
+			"fps": 24,
+			"name": "TrickyDeathBack",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				196,
+				202
+			],
+			"anim": "dieTRICK-2",
+			"fps": 24,
+			"name": "TrickyDeathFront",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				60,
+				61
+			],
+			"anim": "idle-deimos",
+			"fps": 24,
+			"name": "DeimosIdle",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
+	"no_antialiasing": false,
+	"image": "characters/gf-grunt",
+	"position": [
+		-60,
+		20
+	],
+	"healthicon": "gf",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-170,
+		-220
+	],
+	"sing_duration": 3.8,
+	"scale": 0.7
+}
