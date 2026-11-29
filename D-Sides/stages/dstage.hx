@@ -90,7 +90,7 @@ function onCreatePost() {
         papa.setFloat('str', 1);
         papa.setFloat('thr', 0.1);
         papa.setFloat('AA_STAGES', 2);
-        dad.shader = papa;
+        game.dad.shader = papa;
 
         var polo = game.createRuntimeShader('DropShadow');
         polo.setFloat('brightness', 0);
@@ -103,7 +103,7 @@ function onCreatePost() {
         polo.setFloat('str', 1);
         polo.setFloat('thr', 0.1);
         polo.setFloat('AA_STAGES', 2);
-        boyfriend.shader = polo;
+        game.boyfriend.shader = polo;
 
         var pola = game.createRuntimeShader('DropShadow');
         pola.setFloat('brightness', 0);
@@ -116,7 +116,7 @@ function onCreatePost() {
         pola.setFloat('str', 1);
         pola.setFloat('thr', 0.1);
         pola.setFloat('AA_STAGES', 2);
-        gf.shader = pola;
+        game.gf.shader = pola;
     }
 
     return;
@@ -125,8 +125,8 @@ function onCreatePost() {
 
 function onUpdatePost(){
     if (ClientPrefs.data.shaders && PlayState.SONG.song == 'D-Dad Battle'){
-        dad.shader.setFloatArray('uFrameBounds', [dad.frame.uv.x, dad.frame.uv.y, dad.frame.uv.width, dad.frame.uv.height]);
-        dad.shader.setFloat('angOffset', FlxAngle.asRadians(dad.frame.angle));
+        game.dad.shader.setFloatArray('uFrameBounds', [dad.frame.uv.x, dad.frame.uv.y, dad.frame.uv.width, dad.frame.uv.height]);
+        game.dad.shader.setFloat('angOffset', FlxAngle.asRadians(dad.frame.angle));
 
         game.boyfriend.shader.setFloatArray('uFrameBounds', [boyfriend.frame.uv.x, boyfriend.frame.uv.y, boyfriend.frame.uv.width, boyfriend.frame.uv.height]);
         game.boyfriend.shader.setFloat('angOffset', FlxAngle.asRadians(boyfriend.frame.angle));
