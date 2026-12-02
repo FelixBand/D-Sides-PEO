@@ -1,0 +1,57 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				229,
+				427
+			],
+			"anim": "rhyme",
+			"fps": 24,
+			"name": "RHYME",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				229,
+				427
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "RHYME",
+			"indices": [
+				0,
+				1
+			],
+			"flipX": false
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/exe/Zeph/try_harder/rhyme",
+	"position": [
+		40,
+		140
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "fakemighty",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -6911037,
+	"camera_position": [
+		90,
+		30
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

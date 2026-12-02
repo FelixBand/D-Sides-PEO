@@ -1,58 +1,57 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				-15
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "GFLeft",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "GFLeft"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				-35
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "GFDown",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "GFDown"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				32
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "GFUp0",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "GFUp0"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				3
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "GFRight",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "GFRight"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-4,
 				-25
 			],
-			"anim": "sad",
+			"loop": false,
 			"fps": 24,
-			"name": "GFSad",
+			"anim": "sad",
 			"indices": [
 				0,
 				1,
@@ -67,33 +66,33 @@
 				10,
 				11,
 				12
-			]
+			],
+			"name": "GFSad"
 		},
 		{
-			"loop": true,
 			"offsets": [
 				0,
 				11
 			],
-			"anim": "hairBlow",
+			"loop": true,
 			"fps": 24,
-			"name": "GFHairBlowing",
+			"anim": "hairBlow",
 			"indices": [
 				0,
 				1,
 				2,
 				3
-			]
+			],
+			"name": "GFHairBlowing"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				-1
 			],
-			"anim": "hairFall",
+			"loop": false,
 			"fps": 24,
-			"name": "GFHairSettle",
+			"anim": "hairFall",
 			"indices": [
 				0,
 				1,
@@ -107,29 +106,30 @@
 				9,
 				10,
 				11
-			]
+			],
+			"name": "GFHairSettle"
 		},
 		{
-			"loop": true,
 			"offsets": [
 				-4,
 				-34
 			],
-			"anim": "scared",
+			"loop": true,
 			"fps": 24,
-			"name": "GFScared",
-			"indices": []
+			"anim": "scared",
+			"indices": [],
+			"name": "GFScared"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				-1
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "danceLeft",
-			"flipX": false,
+			"fps": 24,
+			"name": "GFIdle",
 			"indices": [
 				30,
 				0,
@@ -146,18 +146,18 @@
 				11,
 				12
 			],
-			"name": "GFIdle"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "danceRight",
-			"flipX": false,
+			"fps": 24,
+			"name": "GFIdle",
 			"indices": [
 				15,
 				16,
@@ -172,122 +172,122 @@
 				25,
 				26
 			],
-			"name": "GFIdle"
+			"flipX": false
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				2
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "cheer",
-			"fps": 24,
-			"name": "GFCheer",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFCheer"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				2
 			],
-			"anim": "hey",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GFCheer",
+			"anim": "hey",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFCheer"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-4,
 				3
 			],
-			"anim": "phone",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GFUpStakes",
+			"anim": "phone",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFUpStakes"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				-10
 			],
-			"anim": "singLEFT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GFIdleLeftAlt",
+			"anim": "singLEFT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFIdleLeftAlt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				15
 			],
-			"anim": "singRIGHT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GFIdleRightAlt",
+			"anim": "singRIGHT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFIdleRightAlt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				21
 			],
-			"anim": "singUP-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GFIdleUpAlt",
+			"anim": "singUP-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFIdleUpAlt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				-30
 			],
-			"anim": "singDOWN-alt",
-			"fps": 24,
-			"name": "GFIdleDown",
-			"indices": [],
-			"flipX": false
-		},
-		{
+			"flipY": false,
 			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-5,
-				7
-			],
-			"anim": "ending",
 			"fps": 24,
-			"name": "Gfshock",
+			"anim": "singDOWN-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GFIdleDown"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-5,
 				7
 			],
-			"anim": "ending-loop",
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "ending",
+			"flipX": false,
+			"indices": [],
+			"name": "Gfshock"
+		},
+		{
+			"offsets": [
+				-5,
+				7
+			],
+			"flipY": false,
+			"loop": true,
 			"fps": 15,
-			"name": "Gfshock",
+			"anim": "ending-loop",
+			"flipX": false,
 			"indices": [
 				45,
 				46,
@@ -301,21 +301,18 @@
 				54,
 				55
 			],
-			"flipX": false
+			"name": "Gfshock"
 		}
 	],
-	"taunts": [
-		"hey",
-		"hey",
-		"hey",
-		"hey"
-	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": false,
 	"image": "characters/gf-d",
 	"position": [
 		-90,
 		-50
 	],
+	"speaker": null,
 	"healthicon": "gf-d",
 	"flip_x": false,
 	"healthbar_colors": [
@@ -325,8 +322,9 @@
 	],
 	"camera_position": [
 		0,
-		-80
+		0
 	],
 	"sing_duration": 4,
+	"dead_character": null,
 	"scale": 1
 }

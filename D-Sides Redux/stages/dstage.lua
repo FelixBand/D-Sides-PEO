@@ -1,6 +1,6 @@
 function onCreate()
     makeAnimatedLuaSprite('bg', 'backgrounds/week1', -745, -320)
-    addAnimationByPrefix('bg', 'idle', songName ~= 'D-Dad Battle' and 'week_1' or 'dark', 24, true)
+    addAnimationByPrefix('bg', 'idle', songName ~= 'Dad Battle' and 'week_1' or 'dark', 24, true)
     addLuaSprite('bg', false)
     scaleObject('bg', 1.3, 1)
 
@@ -19,7 +19,7 @@ function onCreate()
         setScrollFactor('audience', 1.07, 0.9)
     end
 
-    if songName == 'Tutorial' then
+    if songName == 'Tutorial Redux' then
         makeAnimatedLuaSprite('speak1', 'backgrounds/speakers', 300, -900)
         addAnimationByPrefix('speak1', 'idle', 'BGSpeaker0', 24, false)
         addLuaSprite('speak1', false)
@@ -31,7 +31,7 @@ function onCreate()
 end
 
 function onStepHit()
-    if songName == 'Tutorial' then
+    if songName == 'Tutorial Redux' then
         if curStep == 368 then
             doTweenY('speak1', 'speak1', -400, 2.3, 'circInOut')
             doTweenY('speak2', 'speak2', -400, 2.3, 'circInOut')
@@ -48,16 +48,8 @@ function onStepHit()
 end
 
 function onBeatHit()
-    if songName == 'Tutorial' then
+    if songName == 'Tutorial Redux' then
         playAnim('speak1', 'idle', true)
         playAnim('speak2', 'idle', true)
-    end
-end
-
-function onCreatePost()
-    if songName == 'Dad Battle' then
-        setProperty('boyfriend.color', 0x7266c1)
-        setProperty('dad.color', 0x7266c1)
-        setProperty('gf.color', 0x7266c1)
     end
 end

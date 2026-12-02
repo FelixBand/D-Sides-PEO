@@ -23,7 +23,7 @@ function onCreatePost()  {
 	high_shader = game.createRuntimeShader('high');
 
 	if (ClientPrefs.data.shaders) {
-		camGame.setFilters([new ShaderFilter(high_shader),new ShaderFilter(trippy_shader)]);
+		game.camGame.setFilters([new ShaderFilter(high_shader),new ShaderFilter(trippy_shader)]);
 	}
 
 	return;
@@ -33,17 +33,16 @@ var high_during_fresh:Bool = false;
 var beatboxing_on:Bool = false;
 
 function onEvent(eventName, value1, value2) {
-	switch (eventName) {
-        case 'Song Events':
-            if (!ClientPrefs.lowQuality) {
-                    switch (value1) {
-                        case 'Fresh Dimming':
-                            if (value2.toLowerCase() == 'on') high_during_fresh = true; else high_during_fresh = false;
+	if (!ClientPrefs.data.lowQuality) {
+		if (eventName == 'Song Events') {
+			if (value1 == 'Fresh Dimming') {
+				if (value2.toLowerCase() == 'on') high_during_fresh = true; else high_during_fresh = false;
+			}
 
-						case 'Beatboxing':
-							if (value2.toLowerCase() == 'on') beatboxing_on = true; else beatboxing_on = false;
-                    }
-            }
+			if (value1 == 'Beatboxing') {
+				if (value2.toLowerCase() == 'on') beatboxing_on = true; else beatboxing_on = false;
+			}
+        }
     }
 
 	return;

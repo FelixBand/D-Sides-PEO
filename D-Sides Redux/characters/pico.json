@@ -1,0 +1,170 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "PicoIdle"
+		},
+		{
+			"offsets": [
+				-40,
+				-1
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "PicoDown"
+		},
+		{
+			"offsets": [
+				-1,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "PicoLeft"
+		},
+		{
+			"offsets": [
+				6,
+				-2
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "PicoRight"
+		},
+		{
+			"offsets": [
+				-6,
+				-9
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "PicoUp"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "burp",
+			"fps": 24,
+			"name": "PicoBurp",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				1,
+				-1
+			],
+			"anim": "singRELOAD",
+			"fps": 24,
+			"name": "PicoReload",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-2,
+				-1
+			],
+			"anim": "shit",
+			"fps": 24,
+			"name": "PicoShit",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-2,
+				-1
+			],
+			"anim": "shit-loop",
+			"fps": 24,
+			"name": "PicoShit",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				2,
+				1
+			],
+			"anim": "singSHOOT",
+			"fps": 24,
+			"name": "PicoShoot",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				2,
+				1
+			],
+			"anim": "shoot",
+			"fps": 24,
+			"name": "PicoShoot",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/pico-d",
+	"position": [
+		-60,
+		160
+	],
+	"speaker": null,
+	"healthicon": "pico-d",
+	"flip_x": false,
+	"healthbar_colors": [
+		234,
+		151,
+		195
+	],
+	"camera_position": [
+		-50,
+		10
+	],
+	"sing_duration": 6.1,
+	"dead_character": null,
+	"scale": 1
+}

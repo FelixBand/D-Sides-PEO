@@ -1,0 +1,251 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-70,
+				30
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "ved idle alt",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				46,
+				7
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "ved right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				33,
+				15
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "ved miss right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				2
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "ved down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				3,
+				-1
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "ved miss down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				61,
+				6
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "ved up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				53,
+				15
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "ved miss up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-142,
+				10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "ved left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-150,
+				10
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "ved miss left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-112,
+				20
+			],
+			"anim": "giggle",
+			"fps": 24,
+			"name": "ved giggle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-122,
+				10
+			],
+			"anim": "boo",
+			"fps": 24,
+			"name": "ved scare",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-42,
+				10
+			],
+			"anim": "tick",
+			"fps": 24,
+			"name": "tick",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-112,
+				10
+			],
+			"anim": "fuckingDie",
+			"fps": 24,
+			"name": "ved gameover",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"name": "ved idle"
+		},
+		{
+			"offsets": [
+				128,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "ved scare"
+		},
+		{
+			"offsets": [
+				128,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "ved scare"
+		},
+		{
+			"offsets": [
+				128,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "ved scare"
+		},
+		{
+			"offsets": [
+				128,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "ved scare"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-110,
+				10
+			],
+			"anim": "ring",
+			"fps": 24,
+			"name": "ved call",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"ghosts_enabled": false,
+	"image": "characters/ourple/ved_mew",
+	"position": [
+		-980,
+		-80
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "guyy",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -704660,
+	"camera_position": [
+		67,
+		-52
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 2.3,
+	"_editor_isPlayer": true
+}

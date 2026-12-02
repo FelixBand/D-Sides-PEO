@@ -23,7 +23,7 @@ function onCreatePost()  {
 
 		high_shader = game.createRuntimeShader('high');
 	
-		camGame.setFilters([new ShaderFilter(high_shader),new ShaderFilter(trippy_shader)]);
+		game.camGame.setFilters([new ShaderFilter(high_shader),new ShaderFilter(trippy_shader)]);
 	}
 
 	return;

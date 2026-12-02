@@ -27,15 +27,15 @@ function onStepHit() {
         FlxTween.tween(camHUD, {alpha: 0.4}, 2);
 
         game.isCameraOnForcedPos = true;
-        camFollow.setPosition(gf.getMidpoint().x + (gf.cameraPosition[0] + girlfriendCameraOffset[0]), gf.getMidpoint().y + (gf.cameraPosition[1] + girlfriendCameraOffset[1]));
+        camFollow.setPosition(game.gf.getMidpoint().x + (game.gf.cameraPosition[0] + girlfriendCameraOffset[0]), game.gf.getMidpoint().y + (game.gf.cameraPosition[1] + girlfriendCameraOffset[1]));
 
-        boyfriend.playAnim('scene', true);
-        boyfriend.specialAnim = true;
+        game.boyfriend.playAnim('scene', true);
+        game.boyfriend.specialAnim = true;
 
-        gf.playAnim('scene', true);
-        gf.specialAnim = true;
-        gf.idleSuffix = '-tricky';
-        gf.recalculateDanceIdle();
+        game.gf.playAnim('scene', true);
+        game.gf.specialAnim = true;
+        game.gf.idleSuffix = '-tricky';
+        game.gf.recalculateDanceIdle();
     }
 
     return;
@@ -55,14 +55,14 @@ function onEvent(name, v1, v2) {
 
                 canMoveLeft = canMoveRight = false;
 
-                boyfriend.playAnim('end', true);
-                boyfriend.specialAnim = true;
-                boyfriend.skipDance = true;
+                game.boyfriend.playAnim('end', true);
+                game.boyfriend.specialAnim = true;
+                game.boyfriend.skipDance = true;
 
-                dad.skipDance = true;
+                game.dad.skipDance = true;
                 new FlxTimer().start(0.5, ()->{
-                    dad.playAnim('End', true);
-                    dad.specialAnim = true;
+                    game.dad.playAnim('End', true);
+                    game.dad.specialAnim = true;
 
                     game.getLuaObject("jeebus").playAnim('braaap', true);
                     game.getLuaObject("jeebus").alpha = 1;

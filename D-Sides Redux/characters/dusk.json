@@ -1,0 +1,422 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				590,
+				109
+			],
+			"cameraOffset": [
+				-30,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Dusk/Left"
+		},
+		{
+			"offsets": [
+				547,
+				33
+			],
+			"cameraOffset": [
+				0,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Dusk/Down"
+		},
+		{
+			"offsets": [
+				527,
+				191
+			],
+			"cameraOffset": [
+				0,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Dusk/Up"
+		},
+		{
+			"offsets": [
+				480,
+				92
+			],
+			"cameraOffset": [
+				30,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Dusk/Right"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				479,
+				111
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"name": "Dusk/Idle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				474,
+				110
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"name": "Dusk/Idle",
+			"indices": [
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				524,
+				182
+			],
+			"anim": "ugh",
+			"fps": 24,
+			"name": "Dusk/Ugh",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				468,
+				103
+			],
+			"anim": "annoy",
+			"fps": 24,
+			"name": "Dusk/Annoy",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				476,
+				118
+			],
+			"anim": "sigh",
+			"fps": 24,
+			"name": "Dusk/Sigh",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				479,
+				109
+			],
+			"anim": "danceLeft-alt",
+			"fps": 24,
+			"name": "Dusk/IdleMad",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				472,
+				110
+			],
+			"anim": "danceRight-alt",
+			"fps": 24,
+			"name": "Dusk/IdleMad",
+			"indices": [
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				588,
+				107
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "Dusk/LeftMad",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				485,
+				92
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "Dusk/RightMad",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				547,
+				33
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "Dusk/DownMad",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				485,
+				192
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "Dusk/UpMad",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				617,
+				185
+			],
+			"anim": "throw",
+			"fps": 24,
+			"name": "Dusk/MicSlam",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				617,
+				185
+			],
+			"anim": "throw-loop",
+			"fps": 20,
+			"name": "Dusk/MicSlam",
+			"indices": [
+				38,
+				39,
+				40
+			],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				480,
+				92
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT-hold",
+			"loop": true,
+			"name": "Dusk/Right"
+		},
+		{
+			"offsets": [
+				527,
+				191
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP-hold",
+			"loop": true,
+			"name": "Dusk/Up"
+		},
+		{
+			"offsets": [
+				590,
+				109
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-hold",
+			"loop": true,
+			"name": "Dusk/Left"
+		},
+		{
+			"offsets": [
+				547,
+				33
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-hold",
+			"loop": true,
+			"name": "Dusk/Down"
+		},
+		{
+			"offsets": [
+				547,
+				33
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 10,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-alt-hold",
+			"loop": true,
+			"name": "Dusk/DownMad"
+		},
+		{
+			"offsets": [
+				588,
+				107
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-alt-hold",
+			"loop": true,
+			"name": "Dusk/LeftMad"
+		},
+		{
+			"offsets": [
+				485,
+				92
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT-alt-hold",
+			"loop": true,
+			"name": "Dusk/RightMad"
+		},
+		{
+			"offsets": [
+				485,
+				192
+			],
+			"indices": [
+				1,
+				2
+			],
+			"fps": 12,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP-alt-hold",
+			"loop": true,
+			"name": "Dusk/UpMad"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Dusk/real",
+	"position": [
+		450,
+		10
+	],
+	"dance_every": 1,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "dusk",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -31005,
+	"camera_position": [
+		-545,
+		-141
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,40 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				70,
+				281
+			],
+			"anim": "end",
+			"fps": 24,
+			"name": "New animation",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/bf-end",
+	"position": [
+		115,
+		280
+	],
+	"speaker": null,
+	"healthicon": "pico",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		330,
+		-60
+	],
+	"sing_duration": 4,
+	"dead_character": null,
+	"scale": 1
+}

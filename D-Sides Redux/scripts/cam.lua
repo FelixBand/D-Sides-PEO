@@ -15,15 +15,26 @@ function onCreatePost()
 end
 
 function opponentNoteHit(id,d,t,s)
-    if not mustHitSection then
+    if not mustHitSection and not getProperty('isCameraOnForcedPos') then
         setProperty('camGame.targetOffset.x', anims[d + 1][1] * 25)
         setProperty('camGame.targetOffset.y', anims[d + 1][2] * 25)
+
+        runTimer('still', 1)
     end
 end
 
 function goodNoteHit(id,d,t,s)
-    if mustHitSection then
+    if mustHitSection and not getProperty('isCameraOnForcedPos') then
         setProperty('camGame.targetOffset.x', anims[d + 1][1] * 25)
         setProperty('camGame.targetOffset.y', anims[d + 1][2] * 25)
+
+        runTimer('still', 1)
+    end
+end
+
+function onTimerCompleted(tag)
+    if tag == 'still' then
+        setProperty('camGame.targetOffset.x', 0)
+        setProperty('camGame.targetOffset.y', 0)
     end
 end

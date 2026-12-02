@@ -1,0 +1,40 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				109
+			],
+			"anim": "end",
+			"fps": 24,
+			"name": "New animation",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/pico-end",
+	"position": [
+		-25,
+		250
+	],
+	"speaker": null,
+	"healthicon": "pico",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-150,
+		-20
+	],
+	"sing_duration": 4,
+	"dead_character": null,
+	"scale": 1
+}

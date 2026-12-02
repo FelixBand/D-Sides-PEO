@@ -8,8 +8,7 @@ var rainbow = false;
 var hue;
 var high;
 
-var iconName = game.dad.healthIcon;
-var iconPath = game.dad.Custom ? Paths.modsImages('icons/' + iconName, game.dad.modDir) : Paths.image('icons/icon-' + iconName);
+var iconPath = game.dad.custom ? Paths.image('../' + game.dad.modDir + '/images/icons/icon-' + game.dad.healthIcon) : Paths.image('icons/icon-' + game.dad.healthIcon);
 
 function onUpdate(elapsed){
 	if (ClientPrefs.data.shaders) {
