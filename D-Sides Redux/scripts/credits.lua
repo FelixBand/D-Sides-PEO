@@ -21,7 +21,7 @@ function onCreate()
     scaleObject('disc', 0.3, 0.3)
     setProperty('disc.angularVelocity', 250)
 
-    makeLuaText('credits', 'BY:', screenWidth, -480, 220 + getProperty('songName.height'))
+    makeLuaText('credits', 'BY: ', screenWidth, -480, 220 + getProperty('songName.height'))
     addLuaText('credits')
     setObjectCamera('credits', 'camOther')
     setTextSize('credits', 20)

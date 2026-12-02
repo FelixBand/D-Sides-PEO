@@ -6,7 +6,7 @@ var lyrics = TJSON.parse(Paths.getTextFromFile('data/' + songName + '/lyrics.jso
 var lyrics2;
 
 function onCreatePost() {
-    lyrics2 = new FlxText(0, 500, FlxG.width, '');
+    lyrics2 = new FlxText(0, 560, FlxG.width, '');
     lyrics2.cameras = [camOther];
     lyrics2.setFormat(Paths.font('Pixim.ttf'), 32, FlxColor.WHITE, 'center', FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
     lyrics2.borderSize = 2.5;
