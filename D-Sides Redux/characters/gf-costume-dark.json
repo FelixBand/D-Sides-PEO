@@ -30,7 +30,7 @@
 				13,
 				14
 			],
-			"name": "GFWeek2/GirlfriendDARK/GFIdle"
+			"name": "GFIdle"
 		},
 		{
 			"offsets": [
@@ -61,7 +61,7 @@
 				28,
 				29
 			],
-			"name": "GFWeek2/GirlfriendDARK/GFIdle"
+			"name": "GFIdle"
 		},
 		{
 			"loop": false,
@@ -75,7 +75,7 @@
 			],
 			"anim": "cheer",
 			"fps": 24,
-			"name": "GFWeek2/GirlfriendDARK/GFCheer",
+			"name": "GFCheer",
 			"indices": []
 		},
 		{
@@ -119,7 +119,7 @@
 			],
 			"anim": "scared",
 			"fps": 24,
-			"name": "GFWeek2/GirlfriendDARK/GFScared",
+			"name": "GFScared",
 			"indices": []
 		}
 	],
