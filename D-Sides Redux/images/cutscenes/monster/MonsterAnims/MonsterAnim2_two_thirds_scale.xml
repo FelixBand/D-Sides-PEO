@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker https://www.codeandweb.com/texturepacker -->
+<!-- $TexturePacker:SmartUpdate:498b8e86ae2b82537227a1955fb02609:9d1ea5ad35ece101997dd9a3eb551499:c8a3c45b5393ad33d1a98b62b9de41ab$ -->
+<!-- Scaled down to 2/3 its original size because it's huuuuuge. Psych Online doesn't support spritemaps ;-; -->
+<TextureAtlas imagePath="MonsterAnim2_two_thirds_scale.png" width="15905" height="6004">
+    <SubTexture name="MonsterAnim20000" x="2529" y="497" width="464" height="493" frameX="-372" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20001" x="2529" y="497" width="464" height="493" frameX="-372" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20002" x="5606" y="485" width="466" height="490" frameX="-370" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20003" x="7627" y="476" width="466" height="490" frameX="-370" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20004" x="9185" y="454" rotated="true" width="443" height="485" frameX="-365" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20005" x="4036" y="1015" width="485" height="443" frameX="-365" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20006" x="5606" y="977" width="485" height="443" frameX="-365" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20007" x="6093" y="976" width="481" height="448" frameX="-367" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20008" x="7626" y="968" width="481" height="448" frameX="-367" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20009" x="9179" y="941" width="481" height="448" frameX="-367" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20010" x="493" y="2529" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20011" x="957" y="3010" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20012" x="6149" y="2318" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20013" x="3046" y="1858" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20014" x="6628" y="2795" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20015" x="3410" y="3284" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20016" x="3907" y="3708" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20017" x="3907" y="4187" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20018" x="896" y="3989" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20019" x="3907" y="3708" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20020" x="1843" y="4477" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20021" x="3410" y="3284" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20022" x="4363" y="3708" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20023" x="4386" y="4187" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20024" x="9568" y="2286" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20025" x="10958" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20026" x="9568" y="2742" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20027" x="10047" y="2747" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20028" x="4363" y="3708" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20029" x="6628" y="2795" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20030" x="6149" y="2318" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20031" x="493" y="2529" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20032" x="3907" y="4187" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20033" x="896" y="3989" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20034" x="10047" y="3203" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20035" x="9568" y="2742" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20036" x="9568" y="2286" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20037" x="10958" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20038" x="4386" y="4187" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20039" x="10047" y="2747" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20040" x="4363" y="3708" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20041" x="10955" y="2737" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20042" x="10955" y="3216" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20043" x="8064" y="3588" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20044" x="957" y="3010" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20045" x="6149" y="2318" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20046" x="493" y="2529" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20047" x="8543" y="3590" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20048" x="10955" y="3672" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20049" x="11411" y="2737" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20050" x="3907" y="4187" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20051" x="896" y="3989" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20052" x="10047" y="3203" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20053" x="11434" y="3706" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20054" x="11653" y="451" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20055" x="11297" y="910" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20056" x="11434" y="3706" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20057" x="11653" y="451" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20058" x="11297" y="910" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20059" x="11434" y="3706" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20060" x="11291" y="1366" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20061" x="11414" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20062" x="11776" y="907" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20063" x="11291" y="1366" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20064" x="11414" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20065" x="11776" y="907" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20066" x="11291" y="1366" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20067" x="11414" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20068" x="8543" y="3590" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20069" x="10955" y="3672" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20070" x="11411" y="2737" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20071" x="6628" y="2795" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20072" x="11870" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20073" x="3046" y="1858" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20074" x="6628" y="2795" width="477" height="454" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20075" x="11870" y="2258" rotated="true" width="454" height="477" frameX="-369" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20076" x="4036" y="1460" width="485" height="451" frameX="-365" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20077" x="5606" y="1422" width="485" height="451" frameX="-365" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20078" x="6093" y="1426" width="485" height="451" frameX="-365" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20079" x="2506" y="992" width="516" height="435" frameX="-353" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20080" x="7105" y="1396" width="516" height="435" frameX="-353" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20081" x="7623" y="1418" width="516" height="435" frameX="-353" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20082" x="6093" y="1879" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20083" x="1413" y="3009" rotated="true" width="437" height="497" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20084" x="6620" y="3251" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20085" x="3408" y="3740" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20086" x="7572" y="2270" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20087" x="4819" y="5555" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20088" x="9143" y="1847" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20089" x="8071" y="2271" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20090" x="8570" y="2273" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20091" x="9069" y="2286" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20092" x="10047" y="2248" rotated="true" width="437" height="497" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20093" x="7572" y="2709" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20094" x="8071" y="2710" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20095" x="8570" y="2712" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20096" x="9069" y="2725" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20097" x="8063" y="3149" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20098" x="8562" y="3151" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20099" x="9061" y="3164" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20100" x="9143" y="1847" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20101" x="8071" y="2271" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20102" x="8570" y="2273" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20103" x="9069" y="2286" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20104" x="10047" y="2248" rotated="true" width="437" height="497" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20105" x="7572" y="2709" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20106" x="8071" y="2710" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20107" x="8570" y="2712" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20108" x="9069" y="2725" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20109" x="8063" y="3149" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20110" x="8562" y="3151" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20111" x="9061" y="3164" width="497" height="437" frameX="-361" frameY="-188" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20112" x="1" y="4292" rotated="true" width="423" height="721" frameX="-353" frameY="-206" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20113" x="5994" y="1" width="721" height="423" frameX="-353" frameY="-206" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20114" x="1" y="1" width="687" height="625" frameX="-335" frameY="0" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20115" x="1" y="628" width="687" height="625" frameX="-335" frameY="0" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20116" x="690" y="1" width="725" height="551" frameX="-354" frameY="-72" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20117" x="1" y="1255" rotated="true" width="551" height="725" frameX="-354" frameY="-72" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20118" x="690" y="554" width="720" height="494" frameX="-359" frameY="-131" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20119" x="2194" y="1" width="769" height="494" frameX="-359" frameY="-131" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20120" x="2965" y="1" width="770" height="468" frameX="-358" frameY="-156" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20121" x="1" y="3520" rotated="true" width="468" height="770" frameX="-358" frameY="-156" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20122" x="3737" y="1" width="769" height="469" frameX="-358" frameY="-156" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20123" x="1" y="2759" rotated="true" width="484" height="759" frameX="-368" frameY="-141" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20124" x="1417" y="1" width="775" height="490" frameX="-368" frameY="-141" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20125" x="1" y="1982" rotated="true" width="490" height="775" frameX="-368" frameY="-141" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20126" x="4508" y="1" width="741" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20127" x="5251" y="1" width="741" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20128" x="6628" y="2311" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20129" x="1366" y="3508" rotated="true" width="482" height="470" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20130" x="1850" y="3509" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20131" x="1850" y="3993" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20132" x="2322" y="4381" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20133" x="2325" y="4865" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20134" x="2797" y="4833" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20135" x="2797" y="5317" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20136" x="7100" y="2236" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20137" x="2797" y="4833" width="470" height="482" frameX="-364" frameY="-140" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20138" x="1375" y="3980" rotated="true" width="473" height="470" frameX="-366" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20139" x="10486" y="2258" width="470" height="473" frameX="-366" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20140" x="7107" y="2720" rotated="true" width="456" height="484" frameX="-370" frameY="-169" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20141" x="7119" y="3206" rotated="true" width="456" height="484" frameX="-370" frameY="-169" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20142" x="7577" y="3148" width="484" height="456" frameX="-370" frameY="-169" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20143" x="5606" y="1875" width="485" height="441" frameX="-367" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20144" x="9560" y="3198" width="485" height="441" frameX="-367" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20145" x="7577" y="3606" width="485" height="441" frameX="-367" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20146" x="4025" y="1913" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20147" x="9022" y="3603" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20148" x="9512" y="3641" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20149" x="10002" y="3659" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20150" x="11434" y="3216" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20151" x="11877" y="3211" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20152" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20153" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20154" x="13088" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20155" x="13578" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20156" x="14068" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20157" x="9512" y="3641" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20158" x="10002" y="3659" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20159" x="14558" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20160" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20161" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20162" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20163" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20164" x="10002" y="3659" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20165" x="14558" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20166" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20167" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20168" x="14558" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20169" x="9512" y="3641" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20170" x="10002" y="3659" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20171" x="12651" y="893" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20172" x="13141" y="893" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20173" x="14067" y="897" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20174" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20175" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20176" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20177" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20178" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20179" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20180" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20181" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20182" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20183" x="12598" y="450" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20184" x="13141" y="893" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20185" x="14067" y="897" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20186" x="14557" y="897" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20187" x="15048" y="454" width="488" height="441" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20188" x="11913" y="3701" rotated="true" width="441" height="488" frameX="-365" frameY="-184" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20189" x="4748" y="5054" rotated="true" width="435" height="499" frameX="-359" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20190" x="8141" y="1834" width="499" height="435" frameX="-359" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20191" x="8642" y="1836" width="499" height="435" frameX="-359" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20192" x="1104" y="1469" rotated="true" width="472" height="450" frameX="-382" frameY="-157" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20193" x="11867" y="2737" width="450" height="472" frameX="-382" frameY="-157" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20194" x="13614" y="1367" rotated="true" width="472" height="450" frameX="-382" frameY="-157" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20195" x="1104" y="1469" rotated="true" width="472" height="450" frameX="-382" frameY="-157" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20196" x="10492" y="3659" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20197" x="12319" y="2744" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20198" x="12320" y="3210" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20199" x="10492" y="3659" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20200" x="12319" y="2744" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20201" x="12320" y="3210" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20202" x="10492" y="3659" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20203" x="13151" y="1336" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20204" x="14088" y="1340" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20205" x="14551" y="1340" width="461" height="464" frameX="-375" frameY="-166" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20206" x="12759" y="2258" width="461" height="463" frameX="-380" frameY="-168" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20207" x="13612" y="1819" width="461" height="463" frameX="-380" frameY="-168" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20208" x="14080" y="2202" width="461" height="463" frameX="-380" frameY="-168" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20209" x="4345" y="5574" width="472" height="416" frameX="-375" frameY="-213" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20210" x="13670" y="2711" rotated="true" width="416" height="472" frameX="-375" frameY="-213" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20211" x="13673" y="3656" rotated="true" width="416" height="472" frameX="-375" frameY="-213" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20212" x="3456" y="2314" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20213" x="14543" y="2748" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20214" x="15015" y="2967" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20215" x="14543" y="3174" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20216" x="15015" y="3393" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20217" x="10482" y="4125" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20218" x="11911" y="4191" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20219" x="12383" y="4157" rotated="true" width="424" height="470" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20220" x="11911" y="4617" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20221" x="12383" y="4629" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20222" x="12855" y="4616" rotated="true" width="424" height="470" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20223" x="10480" y="4551" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20224" x="11911" y="5043" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20225" x="12383" y="5055" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20226" x="12855" y="5088" width="470" height="424" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20227" x="13281" y="4613" rotated="true" width="424" height="470" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20228" x="13327" y="5085" rotated="true" width="424" height="470" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20229" x="4865" y="3910" rotated="true" width="424" height="470" frameX="-376" frameY="-207" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20230" x="15013" y="3819" width="475" height="421" frameX="-373" frameY="-209" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20231" x="15013" y="4242" width="475" height="421" frameX="-373" frameY="-209" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20232" x="15013" y="4665" width="475" height="421" frameX="-373" frameY="-209" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20233" x="852" y="4445" width="485" height="388" frameX="-367" frameY="-242" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20234" x="13222" y="1802" rotated="true" width="388" height="485" frameX="-367" frameY="-242" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20235" x="15014" y="1726" width="485" height="388" frameX="-367" frameY="-242" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20236" x="15047" y="1330" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20237" x="14088" y="1806" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20238" x="9025" y="4046" width="483" height="398" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20239" x="5185" y="5054" rotated="true" width="398" height="483" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20240" x="15015" y="2116" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20241" x="14527" y="3600" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20242" x="5585" y="5054" rotated="true" width="398" height="483" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20243" x="5985" y="5054" rotated="true" width="398" height="483" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20244" x="14527" y="3996" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20245" x="14527" y="4392" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20246" x="6385" y="5054" rotated="true" width="398" height="483" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20247" x="9025" y="4446" width="483" height="398" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20248" x="9510" y="4084" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20249" x="9996" y="4102" width="484" height="394" frameX="-366" frameY="-235" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20250" x="9510" y="4480" width="483" height="398" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20251" x="9995" y="4498" width="483" height="398" frameX="-367" frameY="-234" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20252" x="11265" y="453" rotated="true" width="386" height="455" frameX="-375" frameY="-239" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20253" x="5750" y="4049" width="455" height="386" frameX="-375" frameY="-239" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20254" x="690" y="1050" width="554" height="417" frameX="-382" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20255" x="1417" y="493" width="554" height="417" frameX="-382" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20256" x="1973" y="497" width="554" height="417" frameX="-382" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20257" x="935" y="1922" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20258" x="972" y="2466" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20259" x="4523" y="1851" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20260" x="5605" y="2318" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20261" x="1361" y="1921" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20262" x="1398" y="2465" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20263" x="1958" y="1358" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20264" x="2502" y="1429" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20265" x="1958" y="1784" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20266" x="2502" y="1855" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20267" x="4515" y="2277" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20268" x="5059" y="2598" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20269" x="5603" y="2744" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20270" x="426" y="4292" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20271" x="476" y="4836" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20272" x="1824" y="2210" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20273" x="2368" y="2281" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20274" x="2912" y="2314" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20275" x="2322" y="2707" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20276" x="2322" y="3133" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20277" x="2866" y="2740" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20278" x="2866" y="3166" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20279" x="3410" y="2740" rotated="true" width="424" height="542" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20280" x="3928" y="2356" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20281" x="3836" y="2782" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20282" x="4472" y="2703" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20283" x="5016" y="3024" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20284" x="5560" y="3170" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20285" x="9696" y="1822" width="542" height="424" frameX="-374" frameY="-201" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20286" x="10240" y="1822" width="541" height="423" frameX="-374" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20287" x="10783" y="1833" width="541" height="423" frameX="-374" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20288" x="471" y="3520" rotated="true" width="423" height="541" frameX="-374" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20289" x="4095" y="472" rotated="true" width="409" height="541" frameX="-373" frameY="-218" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20290" x="2322" y="3559" width="541" height="409" frameX="-373" frameY="-218" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20291" x="2865" y="3592" width="541" height="409" frameX="-373" frameY="-218" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20292" x="2322" y="3970" width="541" height="409" frameX="-373" frameY="-218" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20293" x="5068" y="938" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20294" x="5068" y="1353" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20295" x="5068" y="1768" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20296" x="5067" y="2183" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20297" x="2865" y="4003" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20298" x="902" y="4835" rotated="true" width="413" height="536" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20299" x="1787" y="4933" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20300" x="2794" y="4418" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20301" x="3332" y="4594" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20302" x="3870" y="4643" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20303" x="3269" y="5009" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20304" x="3807" y="5058" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20305" x="3269" y="5424" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20306" x="3807" y="5473" width="536" height="413" frameX="-376" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20307" x="3403" y="4179" width="502" height="413" frameX="-377" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20308" x="1339" y="4452" width="502" height="413" frameX="-377" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20309" x="7623" y="1855" width="502" height="413" frameX="-377" frameY="-214" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20310" x="1824" y="2636" width="480" height="371" frameX="-375" frameY="-256" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20311" x="15533" y="909" rotated="true" width="371" height="480" frameX="-375" frameY="-256" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20312" x="15533" y="1391" rotated="true" width="371" height="480" frameX="-375" frameY="-256" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20313" x="1578" y="1354" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20314" x="4874" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20315" x="5254" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20316" x="5634" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20317" x="6014" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20318" x="6394" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20319" x="10952" y="4948" width="480" height="378" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20320" x="8541" y="4451" width="480" height="378" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20321" x="6394" y="4572" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20322" x="10952" y="4948" width="480" height="378" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20323" x="13707" y="4590" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20324" x="13753" y="5072" rotated="true" width="378" height="480" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20325" x="15003" y="5088" width="480" height="378" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20326" x="15003" y="5468" width="480" height="378" frameX="-379" frameY="-249" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20327" x="15538" y="454" rotated="true" width="364" height="453" frameX="-375" frameY="-265" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20328" x="14088" y="3135" width="453" height="364" frameX="-375" frameY="-265" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20329" x="4359" y="3208" width="403" height="498" frameX="-386" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20330" x="1787" y="5348" rotated="true" width="498" height="403" frameX="-386" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20331" x="2287" y="5349" rotated="true" width="498" height="403" frameX="-386" frameY="-132" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20332" x="10954" y="4128" rotated="true" width="478" height="408" frameX="-385" frameY="-149" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20333" x="12809" y="4136" width="408" height="478" frameX="-385" frameY="-149" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20334" x="10954" y="4538" rotated="true" width="478" height="408" frameX="-385" frameY="-149" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20335" x="8064" y="4044" rotated="true" width="475" height="408" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20336" x="11434" y="4162" rotated="true" width="475" height="408" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20337" x="11434" y="4572" rotated="true" width="475" height="408" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20338" x="11434" y="4982" rotated="true" width="475" height="408" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20339" x="13219" y="4136" width="408" height="475" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20340" x="14133" y="4920" width="408" height="475" frameX="-385" frameY="-153" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20341" x="14133" y="5397" width="408" height="475" frameX="-385" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20342" x="15485" y="5207" width="408" height="475" frameX="-385" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20343" x="15501" y="1873" width="403" height="482" frameX="-386" frameY="-148" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20344" x="15501" y="2357" width="403" height="482" frameX="-386" frameY="-148" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20345" x="8541" y="4046" rotated="true" width="482" height="403" frameX="-386" frameY="-148" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20346" x="7245" y="5034" width="421" height="457" frameX="-376" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20347" x="7692" y="4508" width="421" height="457" frameX="-376" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20348" x="8115" y="4454" width="421" height="457" frameX="-376" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20349" x="6641" y="5539" width="416" height="461" frameX="-378" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20350" x="1317" y="5367" rotated="true" width="461" height="416" frameX="-378" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20351" x="10439" y="4977" rotated="true" width="461" height="416" frameX="-378" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20352" x="10399" y="5395" rotated="true" width="461" height="416" frameX="-378" frameY="-172" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20353" x="4408" y="4643" rotated="true" width="464" height="409" frameX="-379" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20354" x="15490" y="4741" width="409" height="464" frameX="-379" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20355" x="6230" y="5539" width="409" height="464" frameX="-379" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20356" x="14543" y="5248" rotated="true" width="458" height="421" frameX="-376" frameY="-174" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20357" x="9054" y="5254" width="421" height="458" frameX="-376" frameY="-174" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20358" x="1" y="5592" rotated="true" width="425" height="411" frameX="-371" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20359" x="428" y="5592" rotated="true" width="425" height="411" frameX="-371" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20360" x="13667" y="2284" width="411" height="425" frameX="-371" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20361" x="902" y="5373" width="406" height="440" frameX="-373" frameY="-193" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20362" x="6207" y="4098" rotated="true" width="440" height="406" frameX="-373" frameY="-193" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20363" x="6649" y="4098" width="406" height="440" frameX="-373" frameY="-193" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20364" x="7059" y="5557" width="397" height="446" frameX="-375" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20365" x="7458" y="5557" width="397" height="446" frameX="-375" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20366" x="7857" y="5557" width="397" height="446" frameX="-375" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20367" x="8256" y="5557" width="397" height="446" frameX="-375" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20368" x="8655" y="5557" width="397" height="446" frameX="-375" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20369" x="9054" y="4846" rotated="true" width="441" height="406" frameX="-373" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20370" x="5750" y="3606" width="406" height="441" frameX="-373" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20371" x="6158" y="3606" width="406" height="441" frameX="-373" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20372" x="6566" y="3690" rotated="true" width="441" height="406" frameX="-373" frameY="-192" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20373" x="3046" y="1429" width="443" height="427" frameX="-367" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20374" x="10526" y="3214" rotated="true" width="427" height="443" frameX="-367" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20375" x="13222" y="2289" width="443" height="427" frameX="-367" frameY="-204" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20376" x="7871" y="1" rotated="true" width="566" height="451" frameX="-389" frameY="-62" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20377" x="8439" y="1" rotated="true" width="566" height="451" frameX="-389" frameY="-62" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20378" x="9007" y="1" rotated="true" width="566" height="451" frameX="-389" frameY="-62" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20379" x="8109" y="911" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20380" x="9662" y="910" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20381" x="10207" y="910" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20382" x="10752" y="910" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20383" x="3491" y="1382" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20384" x="4523" y="1395" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20385" x="9151" y="1391" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20386" x="9696" y="1366" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20387" x="10241" y="1366" rotated="true" width="543" height="454" frameX="-381" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20388" x="8095" y="454" rotated="true" width="543" height="455" frameX="-379" frameY="-84" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20389" x="8640" y="454" rotated="true" width="543" height="455" frameX="-379" frameY="-84" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20390" x="9630" y="453" rotated="true" width="543" height="455" frameX="-379" frameY="-84" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20391" x="13223" y="2718" rotated="true" width="445" height="467" frameX="-374" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20392" x="13224" y="3187" rotated="true" width="445" height="467" frameX="-374" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20393" x="13226" y="3656" rotated="true" width="445" height="467" frameX="-374" frameY="-180" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20394" x="13629" y="4130" width="458" height="458" frameX="-378" frameY="-167" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20395" x="14543" y="4788" width="458" height="458" frameX="-378" frameY="-167" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20396" x="4819" y="3450" width="458" height="458" frameX="-378" frameY="-167" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20397" x="7059" y="4151" width="458" height="458" frameX="-378" frameY="-167" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20398" x="6785" y="5034" width="458" height="458" frameX="-378" frameY="-167" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20399" x="12132" y="451" width="464" height="454" frameX="-375" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20400" x="5318" y="5539" rotated="true" width="454" height="464" frameX="-375" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20401" x="5774" y="5539" rotated="true" width="454" height="464" frameX="-375" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20402" x="13671" y="3185" rotated="true" width="414" height="469" frameX="-374" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20403" x="15490" y="3799" rotated="true" width="414" height="469" frameX="-374" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20404" x="15490" y="4270" rotated="true" width="414" height="469" frameX="-374" frameY="-208" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20405" x="13207" y="5557" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20406" x="13666" y="5557" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20407" x="6774" y="4611" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20408" x="7233" y="4611" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20409" x="8538" y="4831" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20410" x="8115" y="4913" rotated="true" width="421" height="457" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20411" x="7692" y="4967" rotated="true" width="421" height="457" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20412" x="8538" y="4831" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20413" x="8115" y="4913" rotated="true" width="421" height="457" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20414" x="7692" y="4967" rotated="true" width="421" height="457" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20415" x="8538" y="4831" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20416" x="8115" y="4913" rotated="true" width="421" height="457" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20417" x="5291" y="3596" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20418" x="5291" y="4019" width="457" height="421" frameX="-376" frameY="-202" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20419" x="14133" y="4449" rotated="true" width="392" height="469" frameX="-371" frameY="-230" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20420" x="9497" y="4880" width="469" height="392" frameX="-371" frameY="-230" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20421" x="9968" y="4898" width="469" height="392" frameX="-371" frameY="-230" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20422" x="11270" y="1" rotated="true" width="561" height="448" frameX="-380" frameY="-64" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20423" x="11833" y="1" rotated="true" width="561" height="448" frameX="-380" frameY="-64" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20424" x="10175" y="453" rotated="true" width="543" height="455" frameX="-377" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20425" x="10720" y="453" rotated="true" width="543" height="455" frameX="-377" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20426" x="3491" y="925" rotated="true" width="543" height="455" frameX="-377" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20427" x="14070" y="1" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20428" x="14620" y="1" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20429" x="15170" y="1" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20430" x="14070" y="1" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20431" x="14620" y="1" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20432" x="554" y="1469" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20433" x="2995" y="471" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20434" x="3545" y="472" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20435" x="4506" y="485" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20436" x="5056" y="485" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20437" x="6074" y="426" width="451" height="548" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20438" x="6527" y="476" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20439" x="7077" y="476" rotated="true" width="548" height="451" frameX="-379" frameY="-75" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20440" x="4523" y="938" rotated="true" width="543" height="455" frameX="-377" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20441" x="6576" y="929" rotated="true" width="543" height="455" frameX="-377" frameY="-82" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20442" x="14088" y="2667" rotated="true" width="453" height="466" frameX="-373" frameY="-174" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20443" x="14543" y="2280" rotated="true" width="453" height="466" frameX="-373" frameY="-174" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20444" x="15015" y="2512" width="466" height="453" frameX="-373" frameY="-174" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20445" x="9477" y="5274" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20446" x="9938" y="5292" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20447" x="10902" y="5328" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20448" x="11363" y="5392" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20449" x="11824" y="5469" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20450" x="12285" y="5481" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20451" x="12746" y="5514" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20452" x="7059" y="3692" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20453" x="7520" y="4049" rotated="true" width="459" height="457" frameX="-377" frameY="-170" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20454" x="12782" y="2723" rotated="true" width="439" height="469" frameX="-370" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20455" x="12783" y="3194" rotated="true" width="439" height="469" frameX="-370" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20456" x="12785" y="3665" rotated="true" width="439" height="469" frameX="-370" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20457" x="12782" y="2723" rotated="true" width="439" height="469" frameX="-370" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20458" x="12783" y="3194" rotated="true" width="439" height="469" frameX="-370" frameY="-189" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20459" x="12232" y="907" rotated="true" width="417" height="477" frameX="-365" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20460" x="15487" y="2841" rotated="true" width="417" height="477" frameX="-365" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20461" x="15487" y="3320" rotated="true" width="417" height="477" frameX="-365" frameY="-210" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20462" x="9575" y="1" rotated="true" width="563" height="450" frameX="-388" frameY="-64" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20463" x="10140" y="1" rotated="true" width="563" height="450" frameX="-388" frameY="-64" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20464" x="10705" y="1" rotated="true" width="563" height="450" frameX="-388" frameY="-64" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20465" x="8654" y="911" rotated="true" width="523" height="456" frameX="-386" frameY="-104" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20466" x="6580" y="1386" rotated="true" width="523" height="456" frameX="-386" frameY="-104" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20467" x="487" y="2985" width="468" height="498" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20468" x="3525" y="1838" rotated="true" width="498" height="468" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20469" x="1852" y="3009" width="468" height="498" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20470" x="3024" y="924" width="465" height="503" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20471" x="7121" y="929" rotated="true" width="503" height="465" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20472" x="8141" y="1367" rotated="true" width="503" height="465" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20473" x="3024" y="924" width="465" height="503" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20474" x="8646" y="1369" rotated="true" width="503" height="465" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20475" x="10786" y="1366" rotated="true" width="503" height="465" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20476" x="6592" y="1844" rotated="true" width="503" height="465" frameX="-381" frameY="-122" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20477" x="3889" y="3208" width="468" height="498" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20478" x="896" y="3489" width="468" height="498" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20479" x="1317" y="4867" width="468" height="498" frameX="-378" frameY="-128" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20480" x="15047" y="897" width="484" height="431" frameX="-373" frameY="-195" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20481" x="12326" y="2258" rotated="true" width="431" height="484" frameX="-373" frameY="-195" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20482" x="12718" y="1336" rotated="true" width="431" height="484" frameX="-373" frameY="-195" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20483" x="11326" y="1822" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20484" x="11770" y="1386" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20485" x="11800" y="1822" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20486" x="13631" y="893" rotated="true" width="434" height="472" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20487" x="12244" y="1386" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20488" x="12274" y="1822" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20489" x="12748" y="1822" width="472" height="434" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20490" x="14574" y="1806" rotated="true" width="434" height="472" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20491" x="14091" y="3501" rotated="true" width="434" height="472" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20492" x="14091" y="3975" rotated="true" width="434" height="472" frameX="-380" frameY="-190" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20493" x="6147" y="2774" width="479" height="427" frameX="-377" frameY="-198" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20494" x="10526" y="2733" rotated="true" width="427" height="479" frameX="-377" frameY="-198" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20495" x="12356" y="3676" rotated="true" width="427" height="479" frameX="-377" frameY="-198" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20496" x="6104" y="3203" width="514" height="401" frameX="-374" frameY="-222" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20497" x="4345" y="5058" rotated="true" width="401" height="514" frameX="-374" frameY="-222" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20498" x="7107" y="1833" width="514" height="401" frameX="-374" frameY="-222" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20499" x="6104" y="3203" width="514" height="401" frameX="-374" frameY="-222" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20500" x="1" y="5015" rotated="true" width="473" height="575" frameX="-389" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20501" x="6717" y="1" width="575" height="473" frameX="-389" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20502" x="7294" y="1" width="575" height="473" frameX="-389" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20503" x="1" y="5015" rotated="true" width="473" height="575" frameX="-389" frameY="-152" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20504" x="12396" y="1" width="556" height="447" frameX="-385" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20505" x="12954" y="1" width="556" height="447" frameX="-385" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20506" x="13512" y="1" width="556" height="447" frameX="-385" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20507" x="12396" y="1" width="556" height="447" frameX="-385" frameY="-175" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20508" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20509" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20510" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20511" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20512" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20513" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20514" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20515" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20516" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20517" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20518" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20519" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20520" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20521" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20522" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20523" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20524" x="1959" y="916" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20525" x="493" y="1982" rotated="true" width="440" height="545" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+    <SubTexture name="MonsterAnim20526" x="1412" y="912" width="545" height="440" frameX="-382" frameY="-183" frameWidth="1143" frameHeight="857"/>
+</TextureAtlas>
