@@ -8791,7 +8791,6 @@
 		"stage": "and",
 		"validScore": true,
 		"needsVoices": true,
-		"arrowSkin": "",
 		"speed": 2.3,
 		"bpm": 140
 	}
