@@ -1,0 +1,24 @@
+{
+	"songs": [
+		["Tutorial Redux", "gf-d", [249, 120, 95]],
+		["Bopeebo", "dad-d", [168, 1, 52]],
+		["Fresh", "dad-d", [168, 1, 52]],
+		["Dad Battle", "dad-d", [168, 1, 52]]
+	],
+
+	"weekCharacters": [
+		"a",
+		"a",
+		"a"
+	],
+	"weekBackground": "a",
+
+	"storyName": "",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "",
+	"weekName": "",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

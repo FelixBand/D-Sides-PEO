@@ -1,134 +1,134 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 30,
-			"name": "TrickyIdle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "TrickyIdle"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				319,
 				33
 			],
-			"loop": false,
-			"fps": 30,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "TrickyLeft0"
+			"fps": 30,
+			"name": "TrickyLeft0",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-114,
 				-180
 			],
-			"loop": false,
-			"fps": 30,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "TrickyDown0"
+			"fps": 30,
+			"name": "TrickyDown0",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				247,
 				-71
 			],
-			"loop": false,
-			"fps": 30,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "TrickyRight0"
+			"fps": 30,
+			"name": "TrickyRight0",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				94,
 				244
 			],
-			"loop": false,
-			"fps": 30,
 			"anim": "singUP",
-			"indices": [],
-			"name": "TrickyUp0"
+			"fps": 30,
+			"name": "TrickyUp0",
+			"indices": []
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-114,
 				-181
 			],
-			"anim": "singDOWN-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 30,
-			"name": "TrickyDownALT",
+			"anim": "singDOWN-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "TrickyDownALT"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				319,
 				33
 			],
-			"anim": "singLEFT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 30,
-			"name": "TrickyLeftALT",
+			"anim": "singLEFT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "TrickyLeftALT"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				247,
 				-71
 			],
-			"anim": "singRIGHT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 30,
-			"name": "TrickyRightALT",
+			"anim": "singRIGHT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "TrickyRightALT"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				94,
 				244
 			],
-			"anim": "singUP-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 30,
-			"name": "TrickyUpALT0",
+			"anim": "singUP-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "TrickyUpALT0"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": false,
 	"image": "characters/madness/Tricky_Resprite",
 	"position": [
-		0,
+		-90,
 		50
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "tricky",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -13601160,
+	"healthbar_colors": [
+		48,
+		118,
+		120
+	],
 	"camera_position": [
 		-90,
 		130
 	],
-	"gameover_loop_sound": null,
 	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 1
 }

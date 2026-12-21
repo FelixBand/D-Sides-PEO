@@ -1,0 +1,26 @@
+{
+	"songs": [
+		["Try Harder", "zeph", [87, 93, 174]],
+		["Endless", "tenma", [135, 54, 238]],
+		["Milk", "sunky", [154, 58, 219]],
+		["Execution", "dordx", [77, 56, 117]],
+		["Too Slow", "dxeno", [157, 72, 204]],
+		["No Take Backs", "deputy", [132, 0, 132]]
+	],
+
+	"weekCharacters": [
+		"a",
+		"a",
+		"a"
+	],
+	"weekBackground": "a",
+
+	"storyName": "",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "",
+	"weekName": "",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

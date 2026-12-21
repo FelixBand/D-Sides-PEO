@@ -26,9 +26,6 @@ function onStepHit() {
     if (curStep == 528) {
         FlxTween.tween(camHUD, {alpha: 0.4}, 2);
 
-        game.isCameraOnForcedPos = true;
-        camFollow.setPosition(game.gf.getMidpoint().x + (game.gf.cameraPosition[0] + girlfriendCameraOffset[0]), game.gf.getMidpoint().y + (game.gf.cameraPosition[1] + girlfriendCameraOffset[1]));
-
         game.boyfriend.playAnim('scene', true);
         game.boyfriend.specialAnim = true;
 

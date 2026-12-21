@@ -18,3 +18,10 @@ function onCreatePost()
         game.ratingsData.insert(0, epic);
     ]])
 end
+
+function onEvent(n,v1,v2)
+    if n == 'Camera Follow Pos' and v1 == '' and v2 == '' then
+        setProperty('camFollow.x', mustHitSection and getMidpointX('boyfriend') - 100 - (getProperty('boyfriend.cameraPosition[0]') - (getProperty('boyfriendCameraOffset[0]'))) or getMidpointX('dad') + 150 + (getProperty('dad.cameraPosition[0]') + (getProperty('opponentCameraOffset[0]'))))
+        setProperty('camFollow.y', mustHitSection and getMidpointY('boyfriend') - 100 + (getProperty('boyfriend.cameraPosition[1]') + (getProperty('boyfriendCameraOffset[1]'))) or getMidpointY('dad') - 100 + (getProperty('dad.cameraPosition[1]') + (getProperty('opponentCameraOffset[1]'))))
+    end
+end

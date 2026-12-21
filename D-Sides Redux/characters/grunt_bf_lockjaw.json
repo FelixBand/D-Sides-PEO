@@ -1,15 +1,15 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-4,
+				0,
 				0
 			],
-			"anim": "idle",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Bf/idle",
+			"anim": "idle",
+			"flipX": false,
 			"indices": [
 				0,
 				1,
@@ -23,109 +23,135 @@
 				9,
 				10
 			],
-			"flipX": false
+			"name": "idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-66,
+				-56,
 				-63
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "Bf/down",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "down0"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				42,
-				9
+				13
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "Bf/left",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "left0"
 		},
 		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-34,
-				36
-			],
-			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "Bf/right",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				47,
-				131
-			],
-			"anim": "singUP",
-			"fps": 24,
-			"name": "Bf/up",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-66,
-				-69
-			],
-			"anim": "singDOWNmiss",
-			"fps": 24,
-			"name": "Bf/downMISS",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				42,
-				9
-			],
-			"anim": "singLEFTmiss",
-			"fps": 24,
-			"name": "Bf/leftMISS",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-29,
-				36
+				40
 			],
-			"anim": "singRIGHTmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Bf/rightMISS",
+			"anim": "singRIGHT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "right0"
+		},
+		{
+			"offsets": [
+				57,
+				124
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "up0"
+		},
+		{
+			"offsets": [
+				-55,
+				-68
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "downMISS"
+		},
+		{
+			"offsets": [
+				49,
+				14
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "leftMISS"
+		},
+		{
+			"offsets": [
+				-25,
+				40
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "rightMISS"
+		},
+		{
+			"offsets": [
+				58,
+				124
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "upMISS"
+		},
+		{
+			"offsets": [
+				22,
+				46
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "intro",
+			"flipX": false,
+			"indices": [],
+			"name": "BFintro"
 		},
 		{
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				48,
-				131
+				-108,
+				-15
 			],
-			"anim": "singUPmiss",
+			"anim": "block",
 			"fps": 24,
-			"name": "Bf/upMISS",
+			"name": "block",
 			"indices": [],
 			"flipX": false
 		},
@@ -134,45 +160,24 @@
 			"flipY": false,
 			"offsets": [
 				24,
-				20
+				-2
 			],
-			"anim": "intro",
+			"anim": "hit",
 			"fps": 24,
-			"name": "BFintro",
+			"name": "hit",
 			"indices": [],
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-117,
-				-14
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
-			"anim": "block",
-			"flipX": false,
-			"indices": [],
-			"name": "Bf/block"
-		},
-		{
+			"flipY": false,
 			"offsets": [
 				0,
-				0
-			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "hit",
-			"flipX": false,
-			"indices": [],
-			"name": "Bf/hit"
-		},
-		{
-			"offsets": [
-				-3,
 				17
 			],
+			"anim": "end",
+			"fps": 24,
+			"name": "ending",
 			"indices": [
 				0,
 				1,
@@ -213,36 +218,30 @@
 				34,
 				37
 			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "end",
-			"loop": false,
-			"name": "Bf/ending"
+			"flipX": false
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
-	"image": "characters/madness/LockjawBFnGF",
+	"image": "characters/madness/bf-lockjaw",
 	"position": [
-		20,
-		320
+		-40,
+		330
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "bfgrunt",
-	"gameover_character": "grunt_bf-dead",
-	"vslice_sustains": false,
 	"flip_x": true,
-	"healthbar_colour": -1813032,
-	"camera_position": [
-		299,
-		-132
+	"healthbar_colors": [
+		228,
+		85,
+		216
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		149,
+		18
+	],
 	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": true
+	"dead_character": null,
+	"scale": 1
 }

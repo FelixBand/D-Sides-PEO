@@ -1,0 +1,21 @@
+{
+	"songs": [
+		["Soretro", "dario", [200, 191, 231]]
+	],
+
+	"weekCharacters": [
+		"a",
+		"a",
+		"a"
+	],
+	"weekBackground": "a",
+
+	"storyName": "",
+	"difficulties": "Hard",
+	"weekBefore": "",
+	"weekName": "",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

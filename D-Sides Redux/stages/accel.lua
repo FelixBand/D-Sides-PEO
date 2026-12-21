@@ -159,7 +159,7 @@ function onCreatePost()
 
     setObjectOrder('gfGroup', getObjectOrder('speak'))
 
-    createInstance('girl', 'objects.Character', {getMidpointX('gf') - getProperty('gf.width') / 2, getMidpointY('gf') - getProperty('gf.height') / 2, 'grunt_gf_accel', false})
+    createInstance('girl', 'objects.Character', {(getMidpointX('gf') - getProperty('gf.width') / 2) - 150, getMidpointY('gf') - getProperty('gf.height') / 2, 'grunt_gf_accel', false})
 	addInstance('girl', false)
     setScrollFactor('girl', 0.7, 0.6)
     playAnim('girl', 'dieTRICK-2', true)

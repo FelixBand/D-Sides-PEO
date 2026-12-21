@@ -1,249 +1,248 @@
 {
 	"animations": [
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
-				134,
-				86
+				2,
+				21
 			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
 			"anim": "idle-alt",
-			"fps": 24,
-			"name": "HankPhase2Idle",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankPhase2Idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-214,
-				-104
+				74,
+				40
 			],
-			"anim": "intro-flash",
+			"flipY": false,
+			"loop": false,
 			"fps": 28,
-			"name": "HankIntroFlash",
+			"anim": "intro-flash",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankIntroFlash"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
-				205,
-				240
+				52,
+				60
 			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
 			"anim": "intro-loop",
-			"fps": 24,
-			"name": "HankIntro loop",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankIntro loop"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				133,
-				49
+				21,
+				25
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singDOWN-alt",
-			"fps": 24,
-			"name": "HankPhase2Down",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankPhase2Down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				75,
-				108
+				2,
+				17
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "HankDown",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankDown"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				327,
-				362
+				21,
+				15
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT-alt",
-			"fps": 24,
-			"name": "HankPhase2Left",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankPhase2Left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				130,
-				231
+				7,
+				16
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "HankLeft",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankLeft"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-132,
-				82
+				9,
+				23
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singRIGHT-alt",
-			"fps": 24,
-			"name": "HankPhase2Right",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankPhase2Right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-43,
-				196
+				11,
+				16
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "HankRight",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankRight"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				286,
-				578
+				28,
+				8
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singUP-alt",
-			"fps": 24,
-			"name": "HankPhase2Up",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankPhase2Up"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				101,
-				267
+				3,
+				13
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
-			"name": "HankUp",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankUp"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				263,
-				307
+				56,
+				8
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "swing2",
-			"fps": 24,
-			"name": "HankSwingPhase2",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankSwingPhase2"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				262,
-				309
+				57,
+				9
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "swing",
-			"fps": 24,
-			"name": "HankSwing",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankSwing0"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				543,
-				99
+				-3,
+				19
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "trans",
-			"fps": 24,
-			"name": "HankTransition",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "HankTransition"
 		},
 		{
-			"offsets": [
-				43,
-				99
-			],
-			"flipY": false,
 			"loop": true,
-			"fps": 22,
+			"flipY": false,
+			"offsets": [
+				9,
+				19
+			],
 			"anim": "idle",
-			"flipX": false,
-			"indices": [],
-			"name": "HankIdle"
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				213,
-				112
-			],
-			"anim": "end",
-			"fps": 24,
-			"name": "HankEnding",
+			"fps": 22,
+			"name": "HankIdle",
 			"indices": [],
 			"flipX": false
 		},
 		{
 			"offsets": [
-				213,
-				115
+				60,
+				26
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "end-loop",
+			"loop": false,
+			"fps": 24,
+			"anim": "end",
+			"flipX": false,
+			"indices": [],
+			"name": "HankEnding"
+		},
+		{
 			"loop": true,
-			"name": "HankEndingLoop"
+			"flipY": false,
+			"offsets": [
+				58,
+				23
+			],
+			"anim": "end-loop",
+			"fps": 24,
+			"name": "HankEndingLoop",
+			"indices": [],
+			"flipX": false
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
-	"image": "characters/madness/HankLockjaw",
+	"image": "characters/madness/HankLockjaw_two_thirds_scale",
 	"position": [
-		-140,
-		240
+		-410,
+		-110
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "jawhank",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -65536,
-	"camera_position": [
-		-459,
-		-373
+	"healthbar_colors": [
+		255,
+		1,
+		1
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		-169,
+		57
+	],
 	"sing_duration": 6,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 1.3
 }

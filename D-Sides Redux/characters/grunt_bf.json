@@ -1,39 +1,6 @@
 {
 	"animations": [
 		{
-			"offsets": [
-				-10,
-				-10
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "firstDeath",
-			"indices": [],
-			"name": "Boyfriend/BFGameOver"
-		},
-		{
-			"offsets": [
-				-10,
-				-10
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "deathLoop",
-			"indices": [],
-			"name": "Boyfriend/BFRetryLoop"
-		},
-		{
-			"offsets": [
-				-10,
-				-10
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "deathConfirm",
-			"indices": [],
-			"name": "Boyfriend/BFRetryConfirm"
-		},
-		{
 			"loop": false,
 			"offsets": [
 				-4,
@@ -46,14 +13,14 @@
 		},
 		{
 			"offsets": [
-				54,
-				18
+				61,
+				-4
 			],
 			"loop": false,
 			"fps": 24,
 			"anim": "singLEFT",
 			"indices": [],
-			"name": "Left"
+			"name": "Left0"
 		},
 		{
 			"offsets": [
@@ -64,34 +31,34 @@
 			"fps": 24,
 			"anim": "singDOWN",
 			"indices": [],
-			"name": "Down"
+			"name": "Down0"
 		},
 		{
 			"offsets": [
-				56,
-				3
+				51,
+				-1
 			],
 			"loop": false,
 			"fps": 24,
 			"anim": "singRIGHT",
 			"indices": [],
-			"name": "Right"
+			"name": "Right0"
 		},
 		{
 			"offsets": [
-				-1,
-				50
+				-11,
+				40
 			],
 			"loop": false,
 			"fps": 24,
 			"anim": "singUP",
 			"indices": [],
-			"name": "Up"
+			"name": "Up0"
 		},
 		{
 			"offsets": [
-				54,
-				18
+				64,
+				-12
 			],
 			"loop": false,
 			"fps": 24,
@@ -188,8 +155,8 @@
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				40,
-				35
+				38,
+				9
 			],
 			"anim": "scene",
 			"fps": 24,
@@ -199,8 +166,8 @@
 		},
 		{
 			"offsets": [
-				91,
-				14
+				83,
+				6
 			],
 			"flipY": false,
 			"loop": false,
@@ -211,28 +178,29 @@
 			"name": "BFend"
 		}
 	],
+	"taunts": [
+		"hey",
+		"hey",
+		"hey",
+		"hey"
+	],
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
-	"image": "characters/BF/grunt",
+	"image": "characters/bf-grunt",
 	"position": [
 		20,
 		320
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
 	"healthicon": "bfgrunt",
-	"gameover_character": "grunt_bf-dead",
-	"vslice_sustains": false,
 	"flip_x": true,
-	"healthbar_colour": -1813032,
-	"camera_position": [
-		712,
-		-136
+	"healthbar_colors": [
+		228,
+		85,
+		216
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		322,
+		24
+	],
 	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": true
+	"scale": 1
 }

@@ -33,6 +33,8 @@ function onCreate()
     addLuaSprite('overlay3', false)
     setGraphicSize('overlay3', 2400, 2000, true)
     setBlendMode('overlay3', 'add')
+    setScrollFactor('overlay3', 0, 0)
+    screenCenter('overlay3')
     setProperty('overlay3.alpha', 0.001)
 
     makeAnimatedLuaSprite('bg4', songName ~= 'Blammed' and 'backgrounds/week3/week3' or 'backgrounds/week3/week3dark', -800, -441 - (songName == 'Blammed' and -835 or -65))
@@ -85,6 +87,7 @@ function onCreatePost()
             makeAnimatedLuaSprite('blam', 'backgrounds/week3/blam', 200, 210)
             addAnimationByPrefix('blam', 'idle', 'New animation', 24, false)
             addLuaSprite('blam', false)
+            setProperty('blam.alpha', 0.001)
         end
     end
 end
@@ -107,7 +110,7 @@ function onBeatHit()
         blammed_light()
     end
 
-    if curBeat == 240 then
+    if curBeat == 240 and songName == 'Blammed' then
         setProperty('sky.alpha', 0.001)
         setProperty('bg.alpha', 0.001)
         setProperty('bg1.alpha', 0.001)
@@ -122,9 +125,11 @@ function onBeatHit()
         setProperty('dar.alpha', 0.001)
 
         playAnim('blam', 'idle')
+        setProperty('blam.alpha', 1)
 
         setProperty('camFollow.x', 845)
         setProperty('camFollow.y', 745)
+        setProperty('isCameraOnForcedPos', true)
         callMethod("camGame.snapToTarget", {})
         setProperty('defaultCamZoom', 0.65)
         doTweenZoom('zoom', 'camGame', 0.65, 0.325)
@@ -141,5 +146,16 @@ function onEvent(n,v1,v2)
     if n == 'Song Events' and v1 == 'Blammed Lights' then
         blammed_light()
         blammed_lights = not blammed_lights
+    end
+end
+
+function onCountdownTick(t)
+    if t % 2 == 0 then
+        playAnim('who', 'idle')
+        playAnim('alu', 'idle')
+        playAnim('nen', 'danceLeft')
+        playAnim('dar', 'idle')
+    else
+        playAnim('nen', 'danceRight')
     end
 end

@@ -11,6 +11,10 @@ function onCreatePost() {
     lyrics2.setFormat(Paths.font('Pixim.ttf'), 32, FlxColor.WHITE, 'center', FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
     lyrics2.borderSize = 2.5;
     add(lyrics2);
+
+    if (PlayState.SONG.song == 'Accelerant') {
+        lyrics2.font = Paths.font('Impact.ttf');
+    }
 }
 
 function onStepHit() {

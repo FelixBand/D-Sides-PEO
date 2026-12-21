@@ -1,6 +1,10 @@
 function onCreate()
     makeAnimatedLuaSprite('bg', 'backgrounds/week1', -745, -320)
-    addAnimationByPrefix('bg', 'idle', songName ~= 'Dad Battle' and 'week_1' or 'dark', 24, true)
+    if songName == 'Dad Battle' or songName == 'Bobos Chicken' then
+        addAnimationByPrefix('bg', 'idle', 'dark', 24, true)
+    else
+        addAnimationByPrefix('bg', 'idle', 'week_1', 24, true)
+    end
     addLuaSprite('bg', false)
     scaleObject('bg', 1.3, 1)
 
@@ -11,8 +15,8 @@ function onCreate()
     setProperty('light.alpha', 0.05)
     addLuaSprite('light', true)
 
-    if songName  == 'Dad Battle' then
-        makeAnimatedLuaSprite('audience', 'backgrounds/week1', -300, 1330)
+    if songName == 'Dad Battle' or songName == 'Bobos Chicken' then
+        makeAnimatedLuaSprite('audience', 'backgrounds/week1', -300, songName == 'Bobos Chicken' and 730 or 1330 )
         addAnimationByPrefix('audience', 'cheer', 'AudienceCheer', 24, false)
         addAnimationByPrefix('audience', 'idle', 'Audience0', 24, true)
         addLuaSprite('audience', true)

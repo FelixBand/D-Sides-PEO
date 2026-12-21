@@ -1,0 +1,21 @@
+{
+	"songs": [
+		["Bobos Chicken", "dad-d", [168, 1, 52]]
+	],
+
+	"weekCharacters": [
+		"a",
+		"a",
+		"a"
+	],
+	"weekBackground": "a",
+
+	"storyName": "",
+	"difficulties": "Hard",
+	"weekBefore": "",
+	"weekName": "",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

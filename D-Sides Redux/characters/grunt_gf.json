@@ -58,19 +58,22 @@
 				-27,
 				-18
 			],
-			"indices": [],
+			"loop": false,
 			"fps": 24,
 			"anim": "sad",
-			"loop": false,
+			"indices": [],
 			"name": "Miss"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": false,
 	"image": "characters/GF/Grunt_GF",
 	"position": [
-		150,
-		120
+		-20,
+		150
 	],
+	"speaker": null,
 	"healthicon": "gf",
 	"flip_x": false,
 	"healthbar_colors": [
@@ -79,10 +82,10 @@
 		77
 	],
 	"camera_position": [
-		-250,
-		-20
+		-170,
+		-105
 	],
 	"sing_duration": 4,
-	"is_nmv": true,
+	"dead_character": null,
 	"scale": 1
 }
