@@ -12,7 +12,7 @@ function onCreatePost()
     runHaxeCode([[
         import backend.Rating;
 
-        var epic:Rating = new Rating("epic");
+        var epic:Rating = new Rating(PlayState.isPixelStage ? 'epic' : 'pixelUI/epic-pixel');
         epic.hitWindow = 22.5;
         epic.score = 500;
         game.ratingsData.insert(0, epic);

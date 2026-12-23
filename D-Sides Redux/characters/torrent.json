@@ -17,8 +17,8 @@
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				21,
-				40
+				-12,
+				37
 			],
 			"anim": "singDOWN",
 			"fps": 24,
@@ -30,8 +30,8 @@
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				24,
-				28
+				-5,
+				-36
 			],
 			"anim": "singLEFT",
 			"fps": 24,
@@ -43,8 +43,8 @@
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				62,
-				33
+				162,
+				-7
 			],
 			"anim": "singRIGHT",
 			"fps": 24,
@@ -56,8 +56,8 @@
 			"loop": false,
 			"flipY": false,
 			"offsets": [
-				15,
-				72
+				-42,
+				170
 			],
 			"anim": "singUP",
 			"fps": 24,
@@ -67,40 +67,39 @@
 		},
 		{
 			"offsets": [
-				45,
-				55
+				75,
+				109
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "glitch",
 			"loop": false,
+			"fps": 24,
+			"anim": "glitch",
+			"flipX": false,
+			"indices": [],
 			"name": "glitch"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": true,
 	"image": "characters/Troubleshootin/pixel_torrent",
 	"position": [
-		-60,
-		260
+		90,
+		590
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": true,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "torrent",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -295101,
-	"camera_position": [
-		-57,
-		43
+	"healthbar_colors": [
+		251,
+		127,
+		67
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		-157,
+		-157
+	],
 	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 4
 }

@@ -8,7 +8,7 @@ function onCreate()
     setObjectCamera('block', 'camOther')
     setProperty('block.alpha', 0.7)
 
-    makeLuaText('songName', songName, screenWidth, -480, 220)
+    makeLuaText('songName', string.upper(songName), 0, -480, 220)
     addLuaText('songName')
     setObjectCamera('songName', 'camOther')
     setTextSize('songName', 32)
@@ -21,16 +21,16 @@ function onCreate()
     scaleObject('disc', 0.3, 0.3)
     setProperty('disc.angularVelocity', 250)
 
-    makeLuaText('credits', 'BY: ', screenWidth, -480, 220 + getProperty('songName.height'))
+    makeLuaText('credits', 'BY: '..meta.composer, getProperty('block.width') - 35, -480, 220 + getProperty('songName.height'))
     addLuaText('credits')
     setObjectCamera('credits', 'camOther')
-    setTextSize('credits', 20)
+    setTextSize('credits', 26)
     setTextFont('credits', 'rge.ttf')
     setTextAlignment('credits', 'left')
     setTextBorder('credits', 1, '000000', 'OUTLINE')
 
-    for i = 1, #composers do
-        setTextString('credits', getTextString('credits')..composers[i]..'\n')
+    if getProperty('credits.height') > 100 then
+        setTextSize('credits', 18)
     end
 
     if songName == 'Dad Battle' then

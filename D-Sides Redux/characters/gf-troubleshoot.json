@@ -1,10 +1,15 @@
 {
 	"animations": [
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"anim": "danceRight",
+			"fps": 24,
+			"name": "gf idle",
 			"indices": [
 				15,
 				16,
@@ -17,18 +22,18 @@
 				23,
 				24
 			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "danceRight",
-			"loop": false,
-			"name": "gf idle"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"name": "gf idle",
 			"indices": [
 				1,
 				2,
@@ -45,36 +50,30 @@
 				13,
 				14
 			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "danceLeft",
-			"loop": false,
-			"name": "gf idle"
+			"flipX": false
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": false,
 	"image": "characters/Troubleshootin/pixel-gf",
 	"position": [
-		-20,
-		-50
+		0,
+		30
 	],
-	"dance_every": 1,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "gf",
-	"gameover_character": null,
-	"vslice_sustains": true,
 	"flip_x": false,
-	"healthbar_colour": -35256,
-	"camera_position": [
-		-105,
-		85
+	"healthbar_colors": [
+		255,
+		0,
+		0
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		-330,
+		-220
+	],
 	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 4
 }
