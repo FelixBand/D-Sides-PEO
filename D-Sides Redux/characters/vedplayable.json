@@ -14,8 +14,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				46,
-				7
+				-4,
+				19
 			],
 			"anim": "singLEFT",
 			"fps": 24,
@@ -25,7 +25,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				33,
+				-17,
 				15
 			],
 			"anim": "singLEFTmiss",
@@ -36,7 +36,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				0,
+				4,
 				2
 			],
 			"anim": "singDOWN",
@@ -47,8 +47,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				3,
-				-1
+				4,
+				2
 			],
 			"anim": "singDOWNmiss",
 			"fps": 24,
@@ -58,7 +58,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				61,
+				70,
 				6
 			],
 			"anim": "singUP",
@@ -69,7 +69,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				53,
+				63,
 				15
 			],
 			"anim": "singUPmiss",
@@ -80,7 +80,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				-142,
+				58,
 				10
 			],
 			"anim": "singRIGHT",
@@ -91,7 +91,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				-150,
+				50,
 				10
 			],
 			"anim": "singRIGHTmiss",
@@ -102,8 +102,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				-112,
-				20
+				-109,
+				30
 			],
 			"anim": "giggle",
 			"fps": 24,
@@ -124,8 +124,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				-42,
-				10
+				-52,
+				20
 			],
 			"anim": "tick",
 			"fps": 24,
@@ -170,7 +170,7 @@
 		},
 		{
 			"offsets": [
-				128,
+				-120,
 				10
 			],
 			"loop": false,
@@ -181,7 +181,7 @@
 		},
 		{
 			"offsets": [
-				128,
+				-120,
 				10
 			],
 			"loop": false,
@@ -192,8 +192,8 @@
 		},
 		{
 			"offsets": [
-				128,
-				9
+				-120,
+				10
 			],
 			"loop": false,
 			"fps": 24,
@@ -203,7 +203,7 @@
 		},
 		{
 			"offsets": [
-				128,
+				-120,
 				10
 			],
 			"loop": false,
@@ -224,28 +224,27 @@
 			"indices": []
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": false,
 	"image": "characters/ourple/ved_mew",
 	"position": [
-		-980,
-		-80
+		-270,
+		160
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "guyy",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -704660,
-	"camera_position": [
-		67,
-		-52
+	"healthbar_colors": [
+		232,
+		48,
+		124
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		187,
+		-102
+	],
 	"sing_duration": 4,
-	"scale": 2.3,
-	"_editor_isPlayer": true
+	"dead_character": null,
+	"scale": 1.5
 }

@@ -37,28 +37,27 @@
 			"name": "Idle"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": false,
 	"image": "characters/GF/ved",
 	"position": [
-		-590,
-		-280
+		-490,
+		-160
 	],
-	"dance_every": 1,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "gf",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -5963699,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
 	"camera_position": [
 		296,
 		388
 	],
-	"gameover_loop_sound": null,
 	"sing_duration": 4,
-	"scale": 1.6,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 1.6
 }

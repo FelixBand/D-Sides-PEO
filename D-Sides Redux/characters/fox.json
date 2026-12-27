@@ -128,12 +128,12 @@
 				-67,
 				-105
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singLEFTmiss",
 			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"flipX": false,
+			"indices": [],
 			"name": "MissL"
 		},
 		{
@@ -141,12 +141,12 @@
 				-59,
 				-109
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singRIGHTmiss",
 			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"flipX": false,
+			"indices": [],
 			"name": "MissR"
 		},
 		{
@@ -154,12 +154,12 @@
 				-54,
 				-110
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singUPmiss",
 			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"flipX": false,
+			"indices": [],
 			"name": "MissU"
 		},
 		{
@@ -167,36 +167,36 @@
 				-54,
 				-109
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singDOWNmiss",
 			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"flipX": false,
+			"indices": [],
 			"name": "MissD"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
 	"image": "characters/ourple/nuFoxy",
 	"position": [
-		100,
-		90
+		-400,
+		-700
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": "pie",
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "foxy",
-	"gameover_character": "fox",
-	"vslice_sustains": true,
 	"flip_x": true,
-	"healthbar_colour": -9011526,
-	"camera_position": [
-		-286,
-		465
+	"healthbar_colors": [
+		118,
+		126,
+		186
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		214,
+		725
+	],
 	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": true
+	"dead_character": null,
+	"scale": 3
 }

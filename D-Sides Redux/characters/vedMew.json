@@ -213,28 +213,27 @@
 			"indices": []
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": false,
 	"image": "characters/ourple/ved_mew",
 	"position": [
-		-370,
-		10
+		-120,
+		100
 	],
-	"dance_every": 2,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "guyy",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -704660,
-	"camera_position": [
-		-27,
-		20
+	"healthbar_colors": [
+		232,
+		48,
+		124
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		-287,
+		-90
+	],
 	"sing_duration": 4,
-	"scale": 1.5,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 1.5
 }

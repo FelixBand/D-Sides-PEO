@@ -84,16 +84,18 @@ function onCreatePost() {
 		}
 
 		for (i in [game.getLuaObject("who"), game.getLuaObject("alu"), game.getLuaObject("nen"), game.getLuaObject("dar")]) {
-			var back = game.createRuntimeShader('drop');
-			back.setFloat('ang', FlxAngle.asRadians(90));
-			back.setFloatArray('dropColor', [0.56, 0.37, 0.37]);
-			back.setFloat('dist', 22);
-			back.setFloat('thr', 0.1);
-			back.setFloat('str', 1);
-			i.shader = back;
-			i.animation.callback = () -> {
-				i.shader.setFloatArray('uFrameBounds', [i.frame.uv.x, i.frame.uv.y, i.frame.uv.width, i.frame.uv.height]);
-				i.shader.setFloat('angOffset', FlxAngle.asRadians(i.frame.angle));
+			if (ClientPrefs.data.shaders) {
+				var back = game.createRuntimeShader('drop');
+				back.setFloat('ang', FlxAngle.asRadians(90));
+				back.setFloatArray('dropColor', [0.56, 0.37, 0.37]);
+				back.setFloat('dist', 22);
+				back.setFloat('thr', 0.1);
+				back.setFloat('str', 1);
+				i.shader = back;
+				i.animation.callback = () -> {
+					i.shader.setFloatArray('uFrameBounds', [i.frame.uv.x, i.frame.uv.y, i.frame.uv.width, i.frame.uv.height]);
+					i.shader.setFloat('angOffset', FlxAngle.asRadians(i.frame.angle));
+				}
 			}
 
 			i.color = 0xff7266c1;

@@ -1,122 +1,121 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "break",
+			"flipY": false,
+			"loop": false,
 			"fps": 35,
-			"name": "BreakIn",
+			"anim": "break",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BreakIn"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "idle",
-			"fps": 24,
-			"name": "Idle",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "Down",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "Left",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "Right",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Right"
 		},
 		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
 			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singUP",
 			"fps": 24,
-			"name": "Up",
+			"anim": "singUP",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Up"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "approach",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BreakIn",
+			"anim": "approach",
+			"flipX": false,
 			"indices": [
 				0,
 				0
 			],
-			"flipX": false
+			"name": "BreakIn"
 		}
 	],
+	"vocals_file": null,
+	"results_character": null,
 	"no_antialiasing": true,
-	"ghosts_enabled": false,
 	"image": "characters/ourple/phone",
 	"position": [
-		-110,
-		-360
+		80,
+		170
 	],
-	"dance_every": 1,
-	"gameover_intial_sound": null,
-	"scalableOffsets": false,
-	"gameover_confirm_sound": null,
+	"speaker": null,
 	"healthicon": "face",
-	"gameover_character": null,
-	"vslice_sustains": false,
 	"flip_x": false,
-	"healthbar_colour": -6184543,
-	"camera_position": [
-		-108,
-		-46
+	"healthbar_colors": [
+		255,
+		0,
+		0
 	],
-	"gameover_loop_sound": null,
+	"camera_position": [
+		-450,
+		-275
+	],
 	"sing_duration": 6.1,
-	"scale": 4.9,
-	"_editor_isPlayer": false
+	"dead_character": null,
+	"scale": 3.5
 }
